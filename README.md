@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://victor-portfolio-eta.vercel.app">
+  <a href="https://victormateulopez.com">
     <img src="./assets/profile-header.svg" alt="Víctor Mateu López — Software Engineer" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://victor-portfolio-eta.vercel.app">Portfolio</a>
+  <a href="https://victormateulopez.com">My website</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/victor-mateu/">LinkedIn</a>
 </p>
@@ -31,5 +31,5 @@ Personal projects will appear here as they're ready to share.
 ---
 
 <p align="center">
-  <sub>More about my experience and work on <a href="https://victor-portfolio-eta.vercel.app">my portfolio</a>.</sub>
+  <sub>More about my experience and work on <a href="https://victormateulopez.com">my website</a>.</sub>
 </p>
