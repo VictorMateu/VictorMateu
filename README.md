@@ -1,35 +1,16 @@
 <p align="center">
-  <a href="https://victormateulopez.com">
-    <img src="./assets/profile-header.svg" alt="Víctor Mateu López — Software Engineer" width="100%" />
-  </a>
+  <img src="./assets/portrait.jpg" alt="Portrait of V?ctor Mateu L?pez" width="120" height="120" />
 </p>
 
+<h1 align="center">V?ctor Mateu L?pez</h1>
+
+<p align="center"><strong>Software Engineer</strong></p>
+
+Software engineer driven by curiosity and a desire to build useful, reliable systems. I enjoy understanding complex problems, making thoughtful technical decisions and taking ownership of solutions while continually growing as an engineer.
+
+My full stack experience spans frontend, backend, and system integrations, primarily with **TypeScript, React, and Node.js**.
+
 <p align="center">
-  <a href="https://victormateulopez.com">My website</a>
-  &nbsp;·&nbsp;
+  <a href="https://victormateulopez.com">Portfolio</a> ?
   <a href="https://www.linkedin.com/in/victor-mateu/">LinkedIn</a>
-</p>
-
-<br />
-
-## Hi, I'm Víctor
-
-I'm a **software engineer** with a full stack background, working across frontend, backend, APIs, databases, and system integrations.
-
-My main experience is with **TypeScript, React, and Node.js**, but I’m comfortable learning and working with other stacks. I choose tools to fit the problem and enjoy understanding existing systems, solving technical challenges, and turning complex requirements into clear, maintainable software.
-
-<br />
-
-## Selected projects
-
-Personal projects will appear here as they're ready to share.
-
-<!-- Add future projects here with a short description, source code, and a live demo where available. -->
-
-<br />
-
----
-
-<p align="center">
-  <sub>More about my experience and work on <a href="https://victormateulopez.com">my website</a>.</sub>
 </p>
