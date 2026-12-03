@@ -6,8 +6,6 @@ I’m a software engineer who enjoys getting to the bottom of hard problems and 
 
 I care about what happens after the code ships. I ask for feedback, check whether the change solved the original problem, and bring what I learn into the next design. I want to keep getting better at making sound technical decisions and building software people can rely on.
 
-<p>
-  <a href="https://victormateulopez.com"><img src="./assets/website-button.svg" width="154" height="40" alt="Personal website" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/victor-mateu/"><img src="./assets/linkedin-button.svg" width="122" height="40" alt="LinkedIn" /></a>
+<p align="center">
+  <a href="https://victormateulopez.com"><img src="./assets/website-button.svg" width="50%" alt="Personal website" /></a><a href="https://www.linkedin.com/in/victor-mateu/"><img src="./assets/linkedin-button.svg" width="50%" alt="LinkedIn" /></a>
 </p>
