@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/portrait.jpg" alt="Portrait of V?ctor Mateu L?pez" width="120" height="120" />
+  <img src="./assets/portrait.jpg" alt="Portrait of Víctor Mateu López" width="120" height="120" />
 </p>
 
-<h1 align="center">V?ctor Mateu L?pez</h1>
+<h1 align="center">Víctor Mateu López</h1>
 
 <p align="center"><strong>Software Engineer</strong></p>
 
