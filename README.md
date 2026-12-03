@@ -1,16 +1,9 @@
 <p align="center">
-  <img src="./assets/portrait.jpg" alt="Portrait of Víctor Mateu López" width="120" height="120" />
+  <img src="./assets/profile-header.svg" alt="V&#237;ctor Mateu L&#243;pez, Software Engineer" width="100%" />
 </p>
-
-<h1 align="center">Víctor Mateu López</h1>
-
-<p align="center"><strong>Software Engineer</strong></p>
 
 Software engineer driven by curiosity and a desire to build useful, reliable systems. I enjoy understanding complex problems, making thoughtful technical decisions and taking ownership of solutions while continually growing as an engineer.
 
-My full stack experience spans frontend, backend, and system integrations, primarily with **TypeScript, React, and Node.js**.
+I work across frontend, backend, and system integrations, primarily with **TypeScript, React, and Node.js**.
 
-<p align="center">
-  <a href="https://victormateulopez.com">Portfolio</a> ?
-  <a href="https://www.linkedin.com/in/victor-mateu/">LinkedIn</a>
-</p>
+[Portfolio](https://victormateulopez.com) &nbsp;&middot;&nbsp; [LinkedIn](https://www.linkedin.com/in/victor-mateu/)
